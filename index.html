@@ -1,50 +1,212 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>山田太郎のポートフォリオサイト</title>
-  <link rel="icon" href="favicon.png">
-  <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio | Web Creator</title>
+
+  <!-- fabicon -->
+   <link rel="icon" type="image/png" href="fabicon.png">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="reset.css" />
+  <link rel="stylesheet" href="style.css" />
+
+  <meta name="description" content="伝わるデザインで、成果につながるWebサイトを。LP制作・Webデザイン・既存サイト改善に対応するポートフォリオ。">
 </head>
 <body>
-  <header>
-    <img src="yamada.png" alt="太郎のアイコン" width="128" height="128">
-    <h1>
-      山田太郎
-    </h1>
-    <p>
-      Webデザイナー見習いです
-    </p>
-  </header>
 
-  <main>
-    <h2>WORKS</h2>
-    <section>
-      <img src="work-1.png" alt="すごいゲーム" width="400" height="240">
-      <h3>すごいゲーム</h3>
-      <p>すごいゲームです。すごいゲームです。すごいゲームです。すごいゲームです。すごいゲームです。すごいゲームです。すごいゲームです。</p>
-    </section>
-    <section>
-      <img src="work-2.png" alt="すごいゲーム" width="400" height="240">
-      <h3>すごいゲーム</h3>
-      <p>すごいゲームです。すごいゲームです。すごいゲームです。すごいゲームです。すごいゲームです。すごいゲームです。すごいゲームです。</p>
-    </section>
-    <section>
-      <img src="work-3.png" alt="すごいゲーム" width="400" height="240">
-      <h3>すごいゲーム</h3>
-      <p>すごいゲームです。すごいゲームです。すごいゲームです。すごいゲームです。すごいゲームです。すごいゲームです。すごいゲームです。</p>
-    </section>
-  </main>
+  <div class="wrap">
 
-<footer>
-<small>(c) dotinstall.com</small>
-<address>
-  <a href="#" target="_blank"><img src="sns-1.png" alt="SNSアイコン" width="24" height="24"></a>
-  <a href="#" target="_blank"><img src="sns-2.png" alt="SNSアイコン" width="24" height="24"></a>
-</address>
-</footer>
-  
+    <!-- Header -->
+    <header class="site-header" role="banner">
+      <a class="brand" href="index.html">
+        <span class="brand-badge">PORTFOLIO</span>
+        <span>Web Creator</span>
+      </a>
+    </header>
+
+    <!-- Hero -->
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="top-band">WEB CREATOR PORTFOLIO</div>
+
+        <h1 id="hero-title">伝わるデザインで、成果につながるWebサイトを</h1>
+
+        <p class="lead">
+          濃紺の信頼感と青紫グラデーションのモダンさを組み合わせたデザイン。LP制作を中心に、コーポレートサイトや部分的なデザイン制作まで幅広く対応します。
+        </p>
+
+        <div class="actions" role="group" aria-label="主要アクション">
+          <a class="btn primary" href="#contact">LINEで相談</a>
+          <a class="btn ghost" href="#works">制作実績を見る</a>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section class="about" aria-labelledby="about-title">
+        <div class="avatar" aria-hidden="true">
+          <img src="IMG_2372.png">
+        </div>
+        <div class="bio">
+          <h3 id="about-title">自己紹介</h3>
+          <p>
+            “伝わるデザイン”をテーマに、LPやコーポレートサイトの制作を行っています。目的に合わせた構成設計と、ユーザーに伝わるデザインを意識し、成果につながるサイトづくりを心がけています。個人事業主さまから企業さままで、幅広いご相談に対応可能です。丁寧なコミュニケーションを大切にしながら、安心して任せていただける制作を提供します。
+          </p>
+        </div>
+      </section>
+
+      <!-- Services -->
+      <section class="services" aria-labelledby="services-title">
+        <h2 id="services-title" class="section-title">Service</h2>
+
+        <div class="service-list">
+          <div class="service-item" role="article">
+            <h3>LP制作</h3>
+            <p>サービスの魅力がしっかり伝わる“成果につながるLP”を制作します。構成設計からデザイン、コーディングまで一貫して対応します。</p>
+          </div>
+
+          <div class="service-item" role="article">
+            <h3>Webデザイン（デザインのみの依頼もOK）</h3>
+            <p>Figmaを使用したデザイン制作に対応しています。デザインのみのご依頼や、既存デザインの調整も可能です。</p>
+          </div>
+
+          <div class="service-item" role="article">
+            <h3>その他のご相談</h3>
+            <p>既存サイトの改善や小さな修正など、柔軟に対応します。まずはお気軽にご相談ください。</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Works -->
+      <section id="works" class="works" aria-labelledby="works-title">
+        <h2 id="works-title" class="section-title">Works</h2>
+
+        <div class="work-list">
+
+          <article class="work-card" tabindex="0"
+            data-thumb="mainvisual1.jpg"
+            data-title="プロフィールサイト制作"
+            data-desc="模写にて、制作しました。"
+            data-tech="HTML / CSS"
+            data-period="制作期間：2024年6月〜2024年7月"
+            data-url="https://misutani.github.io/Profile/">
+            <div class="work-thumb"></div>
+            <h3 class="work-title">プロフィールサイト制作</h3>
+            <p class="work-desc">コーディング</p>
+            <p class="work-meta">制作期間：2026年2月</p>
+          </article>
+
+          <article class="work-card" tabindex="0"
+          data-thumb="mainvisual2.jpg"
+            data-title="コーポレートサイト制作"
+            data-desc="企業向けコーポレートサイト。模写にて、制作しました。"
+            data-tech="HTML / CSS"
+            data-period="制作期間：2024年3月〜2024年4月"
+            data-url="https://misutani.github.io/practice/">
+            <div class="work-thumb"></div>
+            <h3 class="work-title">コーポレートサイト制作</h3>
+            <p class="work-desc">コーディング</p>
+            <p class="work-meta">制作期間：2025年3月</p>
+          </article>
+
+          <article class="work-card" tabindex="0"
+            data-thumb="portforio.png"
+            data-title="ポートフォリオ制作"
+            data-desc="自身のポートフォリオサイトの制作を一から行いました。"
+            data-tech="HTML / CSS / JavaScript"
+            data-period="制作期間：2025年3月"
+            data-url="https://misutani.github.io/portforio/">
+            <div class="work-thumb"></div>
+            <h3 class="work-title">ポートフォリオ制作</h3>
+            <p class="work-desc">デザイン～コーディング</p>
+            <p class="work-meta">制作期間：2025年3月</p>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Modal -->
+      <div id="workModal" class="modal" aria-hidden="true">
+        <div class="modal-overlay" data-close="true"></div>
+        <div class="modal-panel" role="document" tabindex="-1">
+          <button class="modal-close" aria-label="閉じる" data-close="true">&times;</button>
+          <div class="modal-content">
+            <h3 id="modalTitle"></h3>
+            <p id="modalPeriod" class="meta"></p>
+            <p id="modalDesc"></p>
+            <p id="modalTech" class="meta"></p>
+            <div class="modal-actions">
+              <a id="modalSiteLink" class="btn primary" target="_blank" rel="noopener noreferrer">サイトを見る</a>
+              <button class="btn secondary" data-close="true">閉じる</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact -->
+      <section id="contact" class="contact-section" aria-labelledby="contact-title">
+        <h2 id="contact-title" class="section-title">Contact</h2>
+
+        <div class="contact-grid">
+          <!-- Form -->
+          <form id="contactForm" class="contact-form" action="https://formspree.io/f/xreywyyo" method="post">
+            <label for="name">お名前</label>
+            <input id="name" name="name" type="text" required placeholder="例：山田 太郎">
+
+            <label for="email">メールアドレス</label>
+            <input id="email" name="email" type="email" required placeholder="example@mail.com">
+
+            <label for="service">ご依頼内容</label>
+            <select id="service" name="service" required>
+              <option value="">選択してください</option>
+              <option>LP制作</option>
+              <option>Webデザイン（Figma）</option>
+              <option>既存サイトの改善</option>
+              <option>その他のご相談</option>
+            </select>
+
+            <label for="message">お問い合わせ内容</label>
+            <textarea id="message" name="message" rows="6" required placeholder="ご希望や予算、納期などをできるだけ詳しくご記入ください"></textarea>
+
+            <div class="form-row">
+              <button type="submit" class="btn primary">送信する</button>
+              <button type="reset" class="btn secondary">リセット</button>
+            </div>
+
+            <p id="formNotice" class="form-notice" aria-live="polite"></p>
+          </form>
+
+          <!-- Contact Links -->
+          <aside class="contact-side">
+            <div class="side-card">
+              <h3>LINEで相談</h3>
+              <p>気軽に相談したい方はこちらからどうぞ！</p>
+              <a id="linelink" class="btn line" href="https://lin.ee/rmlL7yo" target="_blank">LINEで相談する</a>
+            </div>
+
+            <div class="side-card">
+              <h3>Instagram</h3>
+              <p>制作事例や制作過程を投稿していきます！<br>こちらからでもご相談ください！</p>
+              <a id="instaLink" class="btn insta" href="https://www.instagram.com/tanikawa5511/" target="_blank">Instagramを見る</a>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      © <span id="year"></span> Web Creator — LP制作 / Webデザイン
+    </footer>
+
+  </div>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
 </body>
 </html>
